@@ -36,6 +36,8 @@ This project focuses on analyzing the Olist Brazilian E-Commerce dataset to unde
 The complete project files, including Excel workbooks, SQL queries, Power BI dashboards, and Tableau visualizations, are available here:
 
 https://drive.google.com/drive/folders/1MJdVhPY2UuPk1hXXoywR2Q9dt5C5RibX?usp=sharing
+### Excel Dashboard
+[Download Excel Dashboard](https://drive.google.com/uc?export=download&id=1Qnr9IFpQvnY_8TzjBPP4-YEFc5qUjdT1)
 
 ## Project Goal
 To convert raw e-commerce data into meaningful business insights that help understand sales performance, improve customer experience, and support data-driven decision-making.
